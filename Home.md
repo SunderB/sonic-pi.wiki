@@ -11,7 +11,7 @@ Patches made on the master branch:
 ## patch-1 - merged 22nd Feb 2018: [#1835](https://github.com/samaaron/sonic-pi/pull/1835)
 Information for building Sonic Pi on Debian Stretch, and build & run scripts for Debian Stretch
 
-## html-gui - work in progress - [1859](https://github.com/samaaron/sonic-pi/pull/1859)
+## html-gui - merged 18th Apr 2018 - [#1859](https://github.com/samaaron/sonic-pi/pull/1859)
 Trying to get the html GUI working
 
 ## patch-3
